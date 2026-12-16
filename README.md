@@ -1,6 +1,6 @@
 # Hi, I'm Anupama 👋
 
-Data Science student (BCA, VTU — 2026) based in Karnataka, India.
+Data Science graduate (BCA, VTU — 2026) based in Karnataka, India.
 
 ## 🔍 What I do
 - Build end-to-end ML pipelines from SQL analysis to Streamlit deployment
@@ -18,4 +18,4 @@ Python · SQL · pandas · scikit-learn · Streamlit · Jupyter · GitHub
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/anupama-g-697288233)
 
 ## 🌱 Currently
-Final year BCA student · Open to Data Analyst and Data Science internships
+Freelance AI trainer · Open to Data Analyst and Data Science entry level jobs.
